@@ -10,3 +10,7 @@ Take a moment to familiarize yourself with content on the `wiki` page and `readm
 + Plink v1.9 (https://www.cog-genomics.org/plink2)
 + 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg)
 + R (https://www.r-project.org)
+
+## Contact:
+Feedback is greatly appreciated!
+Please send suggestions, comments, and questions to: <hessjo@upstate.edu>
