@@ -1,5 +1,5 @@
 ## Welcome to the FLEET wiki! 
-Take a moment to familiarize yourself with this content before downloading FLEET. 
+Take a moment to familiarize yourself with content on the `wiki` and `readme` files. 
 
 Author: Jonathan L. Hess, B.S.
 Year: 2017
