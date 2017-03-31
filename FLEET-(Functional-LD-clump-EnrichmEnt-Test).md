@@ -8,5 +8,5 @@ Take a moment to familiarize yourself with content on the `wiki` page and `readm
 
 ## Software requirements:
 + Plink v1.9 (https://www.cog-genomics.org/plink2)
-+ 1000 Genomes reference data (CEU panel)
++ 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg)
 + R (https://www.r-project.org)
