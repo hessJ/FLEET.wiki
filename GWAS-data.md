@@ -11,7 +11,7 @@ FLEET will automatically run Plink's `--clump` algorithm across chromosomes 1-22
 3. `--clump-r2 0.2`
 4. `--clump-kb 500`
 
-Note that `CEUqc_1kg_phase1_*` reference data were originally downloaded from the `Plink resources` page. I extracted samples corresponding to the CEU population, and implemented the following quality control measures:
+Note that `CEUqc_1kg_phase1_*` reference data were originally downloaded from the [Plink resources](https://www.cog-genomics.org/plink2/resources) page. I extracted samples corresponding to the CEU population, and implemented the following quality control measures:
 1. `--filter-founders`
 2. `--maf 0.01`
 3. `--geno 0.05`
