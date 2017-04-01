@@ -14,7 +14,7 @@ http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 ## 2. Download Plink v1.9 and place in working directory 
 You can skip this step if Plink is already installed on your machine and part of your path  
 
-i.e., editing your `.mybashrc` in MacOS
+i.e., editing your `.mybashrc` config file in MacOS
 
 1. `cat ~/.mybashrc`
 2. `export PATH=$PATH:/PATH/TO/PLINK`
