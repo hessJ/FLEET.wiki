@@ -20,3 +20,7 @@ i.e., editing your `.mybashrc` config file in MacOS with emacs
 2. Type in `export PATH=$PATH:/PATH/TO/PLINK` to new line
 3. Control-x Control-s Control-x control-c
 3. `source ~/.mybashrc` to incorporate changes
+
+### 3. R needs to be installed to run FLEET
+https://cran.r-project.org/mirrors.html (R latest version)
+https://www.rstudio.com/products/rstudio/download/ (Rstudio)
