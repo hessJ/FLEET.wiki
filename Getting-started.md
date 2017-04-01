@@ -10,3 +10,6 @@ http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 
 2. Download project files for FLEET to your working directory:
 `synapse get -q 'SELECT * FROM file WHERE parentId == "syn8547501"' --downloadLocation PATH_TO_WORKING_DIRECTORY`
+
+## Download Plink v1.9 and place in working directory 
+You can skip this step if Plink is already installed on your machine and part of your path  
