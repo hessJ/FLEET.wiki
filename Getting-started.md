@@ -1,9 +1,13 @@
 ## Downloading 1000G reference data (CEU population, pre-QC'd) and positional maps of functional/regulatory elements
 
+Before starting, you should have registered for a Synapse account and become a certified user to download data.
+
 ### Synapse command-line process (suitable for Mac, Linux, and cygwin)
-1. Download Synapse client at the following link (http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients). Follow instructions to login into Synapse account. `synapse login -u USERNAME -p PASSWORD --rememberMe`
+1. Download Synapse client at the following link:
+http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 
-2. Download project files for FLEET
-`synapse get syn8547501 --downloadLocation PATH_TO_WORKING_DIRECTORY`
+Follow instructions to login into Synapse account. 
+`synapse login -u USERNAME -p PASSWORD --rememberMe`
 
-3. 
+2. Download project files for FLEET to your working directory:
+`synapse get -q 'SELECT * FROM file WHERE parentId == "syn8547501"' --downloadLocation PATH_TO_WORKING_DIRECTORY`
