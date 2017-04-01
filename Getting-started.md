@@ -1,4 +1,4 @@
-## Downloading 1000G reference data (CEU population, pre-QC'd) and positional maps of functional/regulatory elements
+## 1. Downloading 1000G reference data (CEU population, pre-QC'd) and positional maps of functional/regulatory elements
 
 Before starting, you should have registered for a Synapse account and become a certified user to download data.
 
@@ -11,5 +11,5 @@ http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 2. Download project files for FLEET to your working directory:
 `synapse get -q 'SELECT * FROM file WHERE parentId == "syn8547501"' --downloadLocation PATH_TO_WORKING_DIRECTORY`
 
-## Download Plink v1.9 and place in working directory 
+## 2. Download Plink v1.9 and place in working directory 
 You can skip this step if Plink is already installed on your machine and part of your path  
