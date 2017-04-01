@@ -6,7 +6,7 @@ Before starting, you should have registered for a Synapse account and become a c
 1. Download Synapse client at the following link:
 http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 
-### `synapse login -u USERNAME -p PASSWORD --rememberMe`
+`synapse login -u USERNAME -p PASSWORD --rememberMe`
 
 2. Download project files for FLEET to your working directory:
-### `synapse get -q 'SELECT * FROM file WHERE parentId == "syn8547501"' --downloadLocation PATH_TO_WORKING_DIRECTORY`
+`synapse get -q 'SELECT * FROM file WHERE parentId == "syn8547501"' --downloadLocation PATH_TO_WORKING_DIRECTORY`
