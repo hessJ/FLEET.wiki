@@ -14,8 +14,9 @@ http://docs.synapse.org/articles/getting_started.html#installing-synapse-clients
 ## 2. Download Plink v1.9 and place in working directory 
 You can skip this step if Plink is already installed on your machine and part of your path  
 
-i.e., editing your `.mybashrc` config file in MacOS
+i.e., editing your `.mybashrc` config file in MacOS with emacs
 
-1. `cat ~/.mybashrc`
-2. `export PATH=$PATH:/PATH/TO/PLINK`
+1. `emacs ~/.my.bashrc`
+2. Type in `export PATH=$PATH:/PATH/TO/PLINK` to new line
+3. Control-x Control-s Control-x control-c
 3. `source ~/.mybashrc` to incorporate changes
