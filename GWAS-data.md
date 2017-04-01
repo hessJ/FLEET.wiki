@@ -22,3 +22,7 @@ Note that `CEUqc_1kg_phase1_*` reference data were originally downloaded from th
 5. `--hwe 1e-06`
 
 Sample information for the 1000G reference data is stored in the text file `g1000_sampleinfo.txt` obtained via Synapse (`syn8547501`)
+
+
+## Psychiatric GWAS data
+https://www.med.unc.edu/pgc/results-and-downloads
