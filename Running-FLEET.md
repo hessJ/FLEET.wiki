@@ -1,0 +1,20 @@
+## Simple guide
+
+### Basic options
+1. Open fleet.R 
+2. Modify `path_to_fleet` to specify full path to fleet.R source code 
+3. Modify `path_to_gwas` to specify full path to GWAS file to be analyzed
+4. Modify the string after `snp_field` to match the header of rsID column in the GWAS file
+5. Modify the string after `clump_field` to match the header of p-value column in the GWAS file
+
+### Advanced options
+1. You can adjust the LD-clumping parameter `r2` as desired. The default (recommended) value is `0.2`
+2. You can adjust the window around SNPs for clumping with the option `ld_window`. The default (recommended) value is `500`
+3. `FLEET` is equipped to handle parallel processing for `clumping`. The default `n_cores` is set to `2`. Setting this value too high can crash `FLEET`.
+
+### How long should FLEET run for? 
++ This depends on how many LD-clumps are recovered from `Plink`, which depends on several factors (i.e., sample size, heritability, polygenic structure) 
++ From experience, a GWAS yielding 50-100K clumps will take 15-30 minutes to analyze all annotations 
++ The longest steps in `FLEET` are (a) `--clump` (can be optimized by tweaking `n_cores`) and (b) the enrichment analysis of `HISTONE` and `RBP` categories because these tracks have the most individual annotations relative to other categories.
+
+
