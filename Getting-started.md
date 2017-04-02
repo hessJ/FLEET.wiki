@@ -34,3 +34,4 @@ https://www.rstudio.com/products/rstudio/download/ (Rstudio)
 3. `GenomicRanges`
 4. `ggplot2` and `ggrepel`
 5. `data.table`
+6. `xtable`
