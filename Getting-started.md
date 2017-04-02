@@ -27,3 +27,10 @@ i.e., editing your `.mybashrc` config file in MacOS with emacs
 ## 3. R needs to be installed to run FLEET
 https://cran.r-project.org/mirrors.html (R latest version)
 https://www.rstudio.com/products/rstudio/download/ (Rstudio)
+
++ Install the following packages:
+1. `plyr`
+2. `foreach` and `doParallel`
+3. `GenomicRanges`
+4. `ggplot2` and `ggrepel`
+5. `data.table`
