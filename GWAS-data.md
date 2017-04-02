@@ -11,7 +11,7 @@ FLEET will automatically run Plink's `--clump` algorithm across chromosomes 1-22
 3. `--clump-r2 0.2`
 4. `--clump-kb 500`
 
-Reference data from the 1000G has been pre-pruned for variants in high LD using the `--indep` algorithm from `Plink`:
+Reference data from the 1000G will be automatically pre-pruned for variants in high LD using the `--indep` algorithm from `Plink`:
 1. `--maf .05 --indep 100 5 2`
 
 Note that `CEUqc_1kg_phase1_*` reference data were originally downloaded from the [Plink resources](https://www.cog-genomics.org/plink2/resources) page. I extracted samples corresponding to the CEU population, and implemented the following quality control measures:
