@@ -17,4 +17,6 @@
 + From experience, a GWAS yielding 50-100K clumps will take 15-30 minutes to analyze all annotations 
 + The longest steps in `FLEET` are (a) `--clump` (can be optimized by tweaking `n_cores`) and (b) the enrichment analysis of `HISTONE` and `RBP` categories because these tracks have the most individual annotations relative to other categories.
 
+### Tips and tricks:
+`fleet.R` is setup to handle the serial processing of multiple GWAS. This assumes that every GWAS file has the same headers for `snp_field` and `clump_field`. If you would like to analyze multiple GWASs in a single run, then switch the `path_to_gwas` string to the following option: `path_to_gwas = list.files(path = PATH_TO_GWAS_FILES, pattern = "", full.names = TRUE)`. This option works best if you have set aside your GWAS files in a specific directory. 
 
