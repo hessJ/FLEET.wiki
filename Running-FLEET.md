@@ -18,5 +18,5 @@
 + The longest steps in `FLEET` are (a) `--clump` (can be optimized by tweaking `n_cores`) and (b) the enrichment analysis of `HISTONE` and `RBP` categories because these tracks have the most individual annotations relative to other categories.
 
 ### Tips and tricks:
-`fleet.R` is setup to handle the serial processing of multiple GWAS. This assumes that each of the GWAS files have the same headers for `snp_field` and `clump_field`. If you would like to analyze multiple GWASs in a single run, then switch the `path_to_gwas` string to the following option: `path_to_gwas = list.files(path = PATH_TO_GWAS_FILES, pattern = "", full.names = TRUE)`. This option works best if you have set aside your GWAS files in a specific directory. 
+`fleet.R` is setup to handle the serial processing of multiple GWAS. This assumes that each of the GWAS files have the same headers for `snp_field` and `clump_field`. If you would like to analyze multiple GWASs in a single run, then switch the `path_to_gwas` string to the following option: `path_to_gwas = list.files(path = PATH_TO_GWAS_FILES, pattern = "", full.names = TRUE)`. This option works best if you have set aside your GWAS files in a specific directory. If you would like to adapt FLEET for a cluster, please contact the author for help. 
 
