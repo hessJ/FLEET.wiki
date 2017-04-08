@@ -6,6 +6,10 @@ Take a moment to familiarize yourself with content on the `wiki` and `readme`.
 + **Affiliation**: SUNY Upstate Medical University; Department of Psychiatry
 + **Supervisor**: Dr. Stephen J. Glatt, PsychGENE Lab
 
+
+[PsychGENe Lab website](www.upstate.edu/psych/research/psychgenelab/)
+
+
 ## Software requirements:
 + Plink v1.9 (https://www.cog-genomics.org/plink2)
 + 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg)
