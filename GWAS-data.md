@@ -8,8 +8,8 @@ It is expected that you will be analyzing a file of genome-wide association stud
 FLEET will automatically run Plink's `--clump` algorithm across chromosomes 1-22. It will use the following parameters by default. 
 1. `--clump-p1 1.0`
 2. `--clump-p2 1.0`
-3. `--clump-r2 0.2`
-4. `--clump-kb 500`
+3. `--clump-r2 0.1`
+4. `--clump-kb 1000`
 
 Reference data from the 1000G will be automatically pre-pruned for variants in high LD using the `--indep` algorithm from `Plink`:
 1. `--maf .05 --indep 100 5 2`
