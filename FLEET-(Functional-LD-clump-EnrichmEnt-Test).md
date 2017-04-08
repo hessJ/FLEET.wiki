@@ -11,6 +11,12 @@ Take a moment to familiarize yourself with content on the `wiki` and `readme`.
 + 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg)
 + R (https://www.r-project.org)
 
+
+## System recommendations:
++ >32GB of RAM 
++ 10GB of free hard drive space
+(FLEET was developed on a Dell Precision R7910 [64GB of RAM, Dual Intel Xeon E5-2630 v3 @ 2.4GHz processors])
+
 ## Contact:
 Feedback is greatly appreciated!
 Please send suggestions, comments, and questions to: <hessjo@upstate.edu>
