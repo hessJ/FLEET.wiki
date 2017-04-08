@@ -13,7 +13,7 @@ Take a moment to familiarize yourself with content on the `wiki` and `readme`.
 
 
 ## System recommendations:
-+ 32GB+ of RAM (beta version is a memory hog. this will be a priority for future updates)
++ 32GB of RAM (beta version is a memory hog. this will be a priority for future updates)
 + 10GB of free hard drive space
 + (FLEET was developed on a Dell Precision R7910 [64GB of RAM, Dual Intel Xeon E5-2630 v3 @ 2.4GHz processors])
 
