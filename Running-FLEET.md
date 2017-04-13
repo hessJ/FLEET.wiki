@@ -14,7 +14,7 @@
 
 ### How long should FLEET run for? 
 + This depends on how many LD-clumps are recovered from `Plink`, which depends on several factors (i.e., sample size, heritability, polygenic structure) 
-+ From experience, a GWAS yielding ~100K clumps will take 15-20 minutes to complete enrichment tests
++ From experience, a GWAS yielding ~100K clumps will take 15-20 minutes to complete weighted regressions and ~1 hour to run permutations (initiated at a p-value < 5e-05). Lowering the permutation p-value threshold can speed things up handsomely.
 + The longest steps in `FLEET` are (a) `--clump` (can be optimized by tweaking `n_cores`) and (b) the enrichment analysis of `HISTONE` and `RBP` categories because these tracks have the most individual annotations relative to other categories.
 
 ### Tips and tricks:
