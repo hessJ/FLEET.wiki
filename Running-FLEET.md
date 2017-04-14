@@ -6,6 +6,7 @@
 3. Modify `path_to_gwas` to specify full path to GWAS file to be analyzed
 4. Modify the string after `snp_field` to match the header of rsID column in the GWAS file
 5. Modify the string after `clump_field` to match the header of p-value column in the GWAS file
+6. Optional: Modify `permStartThreshold` as you see fit. Note that permutations will significantly increase the time it takes for FLEET to run. The default setting is `5e-05`. Setting this to `1` will run permutations on each annotation (>14 hours of run time expected). Setting the value at or near `0` will effectively skip permutations. Total run time without permutations is ~20 minutes. 
 
 ### Advanced options
 1. You can adjust the LD-clumping parameter `r2` as desired. The default (recommended) value is `0.2`
@@ -19,4 +20,3 @@
 
 ### Tips and tricks:
 `fleet.R` is setup to handle the serial processing of multiple GWAS. This assumes that each of the GWAS files have the same headers for `snp_field` and `clump_field`. If you would like to analyze multiple GWASs in a single run, then switch the `path_to_gwas` string to the following option: `path_to_gwas = list.files(path = PATH_TO_GWAS_FILES, pattern = "", full.names = TRUE)`. This option works best if you have set aside your GWAS files in a specific directory. If you would like to adapt FLEET for a cluster, please contact the author for help. 
-
