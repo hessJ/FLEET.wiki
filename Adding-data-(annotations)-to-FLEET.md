@@ -1,5 +1,5 @@
 Here is a simple way that you supplement FLEET's reference files with your own annotations. 
-
+```
 # Simple example
 
 # Required package
@@ -22,3 +22,4 @@ newannot.gr = GRanges(seqnames = paste("chr", newannot$chr, sep = ""),
                       strand = "*", id = newannot$id, tissue = newannot$tissue)
 
 saveRDS(newannot.gr, file = "PATH_TO_FLEET/newannot.Rdata")
+```
