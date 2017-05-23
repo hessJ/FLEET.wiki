@@ -1,4 +1,4 @@
-# Example of how to add SNP-to-annotation data sets in a way that is properly formatted for FLEET 
+```# Example of how to add SNP-to-annotation data sets in a way that is properly formatted for FLEET 
 
 # chromosomal conformation capture (.tsv) DNA-DNA interactions
 
@@ -55,4 +55,4 @@ for( i in 1:length(ddfiles)){
   
   saveRDS(snp_wide, file = paste("~/Google Drive/mac_storage/encode/snp_annot_wide/HIC+SERIES",i,".Rdata", sep = ""))
   
-}
+}```
