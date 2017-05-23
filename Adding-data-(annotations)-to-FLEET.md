@@ -12,7 +12,7 @@ require(FDb.UCSC.snp137common.hg19)
 snp137 = features(FDb.UCSC.snp137common.hg19)
 
 # point to file containing annotations (chrom, bp_start, bp_end, id)
-ddfiles = list.files(path = "~/Documents/encode/chrom3d/", pattern = ".tsv", full.names = T)
+ddfiles = list.files(path = "~PATH_TO_FILE", pattern = ".tsv", full.names = T)
 ddfiles
 
 # load genes coordinates (hg19 distribution)
@@ -53,6 +53,6 @@ for( i in 1:length(ddfiles)){
   snp_wide = tidyr::spread(snp_annot, ID, values)
   snp_wide[is.na(snp_wide)] = 0 
   
-  saveRDS(snp_wide, file = paste("~/Google Drive/mac_storage/encode/snp_annot_wide/HIC+SERIES",i,".Rdata", sep = ""))
+  saveRDS(snp_wide, file = paste("~ PATH_TO_FILE/HIC+SERIES",i,".Rdata", sep = ""))
   
 }
