@@ -55,4 +55,4 @@ for( i in 1:length(ddfiles)){
   
   saveRDS(snp_wide, file = paste("~/Google Drive/mac_storage/encode/snp_annot_wide/HIC+SERIES",i,".Rdata", sep = ""))
   
-}```
+}
