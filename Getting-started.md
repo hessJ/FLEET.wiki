@@ -20,5 +20,5 @@ https://www.rstudio.com/products/rstudio/download/ (Rstudio)
 5. `data.table`
 6. `xtable`
 
-## Bedtools needs to be installed:
+## Bedtools needs to be installed and added to $PATH:
 http://bedtools.readthedocs.io/en/latest/content/installation.html
