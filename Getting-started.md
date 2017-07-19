@@ -19,3 +19,6 @@ https://www.rstudio.com/products/rstudio/download/ (Rstudio)
 4. `ggplot2` and `ggrepel`
 5. `data.table`
 6. `xtable`
+
+## Bedtools needs to be installed:
+http://bedtools.readthedocs.io/en/latest/content/installation.html
