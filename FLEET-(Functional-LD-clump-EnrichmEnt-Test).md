@@ -1,11 +1,11 @@
 ## Welcome to the FLEET wiki! 
 Take a moment to familiarize yourself with content on the `wiki` and `readme`.
 
-+ **Author**: Jonathan L. Hess, Ph.D
-+ **Year**: 2017
-+ **Affiliation**: SUNY Upstate Medical University; Department of Psychiatry
-+ **Supervisors**: Drs. Stephen J. Glatt and Stephen V. Faraone
-+ **PsychGENe Lab website** (www.upstate.edu/psych/research/psychgenelab/)
++ **Author**: `Jonathan L. Hess, Ph.D`
++ **Year**: `2017`
++ **Affiliation**: `SUNY Upstate Medical University; Department of Psychiatry`
++ **Supervisor**: `Drs. Stephen J. Glatt`
++ **PsychGENe Lab website** `(www.upstate.edu/psych/research/psychgenelab/)`
 
 ## Software requirements:
 + Plink v1.9 (https://www.cog-genomics.org/plink2)
