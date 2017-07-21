@@ -12,13 +12,19 @@ i.e., editing your `.mybashrc` config file in MacOS with emacs
 https://cran.r-project.org/mirrors.html (R latest version)
 https://www.rstudio.com/products/rstudio/download/ (Rstudio)
 
-+ Install the following packages:
++ Install the following packages if not present in library:
 1. `plyr`
 2. `foreach` and `doParallel`
 3. `GenomicRanges`
 4. `ggplot2` and `ggrepel`
 5. `data.table`
-6. `xtable`
 
 ## Bedtools needs to be installed and added to $PATH:
 http://bedtools.readthedocs.io/en/latest/content/installation.html
+
+## Example of running FLEET:
+```Navigate to directory containing FLEET (or have in $PATH)...
+
+Rscript FLEET.R --gwas gwas_sumstats.txt --snp-field SNP --clump-field P --out gwas_2017 --threads 3
+
+```
