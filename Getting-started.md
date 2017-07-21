@@ -28,5 +28,5 @@ Navigate to FLEET directory or have in $PATH:
 ```export PATH=$PATH:/usr/username/documents/FLEET```
 
 ```
-Rscript FLEET.R --gwas gwas_sumstats.txt --snp-field SNP --clump-field P --out gwas_2017 --threads 3
+FLEET.R --gwas gwas_sumstats.txt --snp-field SNP --clump-field P --out gwas_2017 --threads 3
 ```
