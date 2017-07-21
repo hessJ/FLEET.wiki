@@ -9,7 +9,7 @@ Take a moment to familiarize yourself with content on the `wiki` and `readme`.
 
 ## Software requirements:
 + Plink v1.9 (https://www.cog-genomics.org/plink2)
-+ 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg)
++ 1000 Genomes reference data (https://www.cog-genomics.org/plink/1.9/resources#1kg) `automatically included with installation of FLEET`
 + R (https://www.r-project.org)
 + bedtools (http://bedtools.readthedocs.io/en/latest/content/installation.html)
 
