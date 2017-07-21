@@ -2,8 +2,8 @@
 
 It is expected that you will be analyzing a file of genome-wide association study (GWAS) summary statistics. This file should have at least two columns:
 
-1. Single nucleotide polymorphism (SNP) matching 1000 Genome rsIDs (--snp-field)
-2. P-value (---clump-field)
+1. Single nucleotide polymorphism (SNP) matching 1000 Genome rsIDs (`--snp-field`)
+2. P-value (`---clump-field`)
 
 FLEET will automatically run Plink's `--clump` algorithm across chromosomes 1-22. It will use the following parameters by default. 
 1. `--clump-p1 1.0`
