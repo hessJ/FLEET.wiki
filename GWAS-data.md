@@ -2,8 +2,8 @@
 
 It is expected that you will be analyzing a file of genome-wide association study (GWAS) summary statistics. This file should have at least two columns:
 
-1. Single nucleotide polymorphism (SNP) rs IDs 
-2. P-value 
+1. Single nucleotide polymorphism (SNP) matching 1000 Genome rsIDs (--snp-field)
+2. P-value (---clump-field)
 
 FLEET will automatically run Plink's `--clump` algorithm across chromosomes 1-22. It will use the following parameters by default. 
 1. `--clump-p1 1.0`
@@ -21,8 +21,5 @@ Note that `CEUqc_1kg_phase1_*` reference data were originally downloaded from th
 4. `--mind 0.05`
 5. `--hwe 1e-06`
 
-Sample information for the 1000G reference data is stored in the text file `g1000_sampleinfo.txt` obtained via Synapse (`syn8547501`)
-
-
-## Psychiatric GWAS data
+## Example GWAS data
 https://www.med.unc.edu/pgc/results-and-downloads
