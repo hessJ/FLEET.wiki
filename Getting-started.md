@@ -23,8 +23,6 @@ https://www.rstudio.com/products/rstudio/download/ (Rstudio)
 http://bedtools.readthedocs.io/en/latest/content/installation.html
 
 ## Example of running FLEET:
-```Navigate to directory containing FLEET (or have in $PATH)...
-
+```Navigate to directory containing FLEET...
 Rscript FLEET.R --gwas gwas_sumstats.txt --snp-field SNP --clump-field P --out gwas_2017 --threads 3
-
 ```
