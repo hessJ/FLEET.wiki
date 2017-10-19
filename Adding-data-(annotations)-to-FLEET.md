@@ -3,4 +3,4 @@ Users can quickly generate annotation tables formatted for FLEET using the scrip
 ``` Example run:
 makeannot.R --file HISTONE.txt --chr CHR --start START --end STOP --id ID --merge TRUE --out HISTONE
 ``` 
-`--merge` will merge ranges that overlap for identical annotations
+`--merge` tells the script whether to merge ranges that overlap for identical annotations.
